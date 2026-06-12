@@ -1,0 +1,44 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    @apply bg-gradient-to-br from-blue-50 to-purple-50;
+  }
+}
+
+@layer components {
+  .btn-primary {
+    @apply bg-gradient-to-r from-purple-500 to-indigo-600 text-white font-bold
+           py-3 px-6 rounded-full shadow-lg hover:shadow-xl
+           transition-all duration-300 transform hover:-translate-y-0.5;
+  }
+  .btn-secondary {
+    @apply bg-white text-purple-600 font-medium py-2 px-4 rounded-full
+           border-2 border-purple-300 hover:border-purple-500
+           transition-colors duration-300;
+  }
+  .card {
+    @apply bg-white rounded-2xl shadow-md p-6 transition-all duration-300
+           hover:shadow-lg border border-gray-100;
+  }
+  .emotion-card {
+    @apply card cursor-pointer transform hover:-translate-y-1
+           transition-transform duration-300;
+  }
+  .chat-bubble {
+    @apply max-w-xs md:max-w-md px-4 py-3 rounded-2xl mb-3;
+  }
+  .user-chat {
+    @apply chat-bubble bg-gradient-to-r from-purple-500 to-indigo-600
+           text-white ml-auto rounded-br-none;
+  }
+  .ai-chat {
+    @apply chat-bubble bg-white text-gray-800 mr-auto rounded-bl-none
+           border border-gray-200;
+  }
+  .gradient-text {
+    @apply bg-clip-text text-transparent bg-gradient-to-r from-purple-500 to-indigo-600;
+  }
+}
